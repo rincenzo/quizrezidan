@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warisan Melayu — Portofolio Kebudayaan</title>
+<meta name="description" content="Portofolio sederhana mengenai kebudayaan Melayu: makanan tradisional, pakaian tradisional, dan kesenian.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Decorative pucuk rebung motif (reused as signature element) ===== -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <pattern id="pucukRebung" width="40" height="46" patternUnits="userSpaceOnUse">
+      <path d="M0,46 L20,0 L40,46 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      <path d="M0,46 L20,14 L40,46 Z" fill="currentColor" opacity="0.55"/>
+    </pattern>
+  </defs>
+</svg>
+
+<!-- ===== NAVBAR ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#beranda" class="nav__brand">
+      <span class="nav__brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 46"><path d="M0,46 L20,0 L40,46 Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M0,46 L20,16 L40,46 Z" fill="currentColor"/></svg>
+      </span>
+      Warisan Melayu
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav__links" id="navLinks">
+      <a href="#beranda" class="active">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#makanan">Makanan</a>
+      <a href="#pakaian">Pakaian</a>
+      <a href="#kesenian">Kesenian</a>
+      <a href="#galeri">Motif</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="beranda">
+  <div class="hero__motif hero__motif--top" aria-hidden="true"></div>
+  <div class="hero__content">
+    <p class="eyebrow">Tanah Melayu · Riau &amp; Nusantara</p>
+    <h1 class="hero__title">Warisan<br><em>Melayu</em></h1>
+    <p class="hero__subtitle">Menelusuri cita rasa, kain tenun, dan irama yang diwariskan turun-temurun dari Bumi Lancang Kuning.</p>
+    <a href="#tentang" class="hero__cta">Jelajahi Warisan <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="hero__motif hero__motif--bottom" aria-hidden="true"></div>
+</section>
+
+<!-- ===== TENTANG ===== -->
+<section class="section section--tentang" id="tentang">
+  <div class="container">
+    <p class="eyebrow">01 — Tentang</p>
+    <h2 class="section__title">Melayu, akar budaya <em>Nusantara</em></h2>
+    <div class="tentang__grid">
+      <p class="tentang__text">
+        Kebudayaan Melayu tumbuh di sepanjang pesisir Sumatra, Semenanjung, hingga Kalimantan, dengan Riau sebagai salah satu
+        pusatnya yang dijuluik <strong>“Bumi Lancang Kuning”</strong>. Budaya ini dibangun dari perpaduan adat istiadat,
+        bahasa, seni tenun, kuliner, dan nilai-nilai Islam yang mengakar kuat dalam keseharian masyarakatnya.
+      </p>
+      <p class="tentang__text">
+        Filosofi hidup orang Melayu tercermin dalam pantun <em>“Tak Melayu hilang di bumi”</em> — sebuah keyakinan bahwa
+        identitas budaya ini akan terus hidup selama nilai, bahasa, dan tradisinya terus dijaga oleh generasi penerus.
+      </p>
+    </div>
+    <div class="stat-row">
+      <div class="stat"><span class="stat__num">01</span><span class="stat__label">Bahasa &amp; sastra lisan</span></div>
+      <div class="stat"><span class="stat__num">02</span><span class="stat__label">Tenun &amp; busana adat</span></div>
+      <div class="stat"><span class="stat__num">03</span><span class="stat__label">Kuliner rempah</span></div>
+      <div class="stat"><span class="stat__num">04</span><span class="stat__label">Seni &amp; musik tradisi</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MAKANAN TRADISIONAL ===== -->
+<section class="section section--dark" id="makanan">
+  <div class="container">
+    <p class="eyebrow eyebrow--light">02 — Cita Rasa</p>
+    <h2 class="section__title section__title--light">Makanan <em>Tradisional</em></h2>
+    <p class="section__lead">Hidangan yang kaya rempah dan santan, disajikan dalam upacara adat maupun santapan sehari-hari.</p>
+
+    <div class="card-grid" id="foodGrid"></div>
+  </div>
+</section>
+
+<!-- ===== PAKAIAN TRADISIONAL ===== -->
+<section class="section" id="pakaian">
+  <div class="container">
+    <p class="eyebrow">03 — Busana</p>
+    <h2 class="section__title">Pakaian <em>Tradisional</em></h2>
+    <p class="section__lead">Setiap helai kain menyimpan makna: status, kesopanan, dan keindahan tenun songket.</p>
+
+    <div class="card-grid card-grid--pakaian" id="clothingGrid"></div>
+  </div>
+</section>
+
+<!-- ===== KESENIAN ===== -->
+<section class="section section--teal" id="kesenian">
+  <div class="container">
+    <p class="eyebrow eyebrow--light">04 — Seni &amp; Irama</p>
+    <h2 class="section__title section__title--light">Kesenian &amp; <em>Musik</em></h2>
+    <div class="art-list" id="artList"></div>
+  </div>
+</section>
+
+<!-- ===== GALERI MOTIF ===== -->
+<section class="section section--motif" id="galeri">
+  <div class="container container--narrow">
+    <p class="eyebrow">05 — Ragam Hias</p>
+    <h2 class="section__title">Motif <em>Pucuk Rebung</em></h2>
+    <p class="section__lead">Motif segitiga berulang ini terinspirasi dari bentuk pucuk bambu muda — melambangkan
+      kehidupan yang terus tumbuh. Motif ini menjadi elemen khas yang menghiasi setiap sudut laman ini.</p>
+    <div class="motif-strip" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="footer__brand">Warisan Melayu</p>
+      <p class="footer__note">Portofolio edukatif kebudayaan Melayu — dibuat untuk tugas kuis pemrograman web.</p>
+    </div>
+    <p class="footer__copy">© <span id="year"></span> Warisan Melayu. Dibuat dengan HTML, CSS &amp; JavaScript.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
